@@ -21,7 +21,7 @@ I’m a robotics and computer science engineer focused on building practical, ef
 
 <div align="center">
 
-![Visitors](https://visitor-badge.laobi.works/visit?repo_id=wilson-adhikari.wilson-adhikari&label=Profile%20Views)
+![Profile Views](https://komarev.com/ghpvc/?username=wilson-adhikari&label=Profile%20Views&color=blue&style=flat)
 
 </div>
 
